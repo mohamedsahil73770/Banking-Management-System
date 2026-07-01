@@ -11,7 +11,7 @@ int menu()
     int option;
 
     printf("\n==============================\n");
-    printf("        BANK MENU\n");
+    printf("        BANK MENU \n");
     printf("==============================\n");
     printf("1. Create Account\n");
     printf("2. Withdraw Amount\n");
